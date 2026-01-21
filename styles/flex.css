@@ -1,0 +1,12 @@
+.parent {
+    padding: 25px;
+    background-color: rgb(4, 36, 63);
+}
+
+.child {
+    border: 5px solid rgb(rgb(141, 6, 6), green, blue);
+    background: rgb(rgb(241, 156, 156), green, blue);
+    padding: 20px;
+    font-size: 20px;
+    margin: 16px 5px;
+}
